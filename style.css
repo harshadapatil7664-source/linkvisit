@@ -1,0 +1,33 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.card {
+    text-align: center;
+    background: #2a2a2a;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.avatar {
+    width: 100px;
+    border-radius: 50%;
+    border: 3px solid #f0db4f; 
+}
+.btn {
+    display: block;
+    background: #f0db4f;
+    color: black;
+    padding: 10px;
+    margin: 10px 0;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.btn:hover { background: #fff; }
